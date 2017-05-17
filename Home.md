@@ -4,9 +4,9 @@ This wiki is designed to help you configure and troubleshoot issues with the jCl
 
 
 # Information
-![](https://camo.githubusercontent.com/5e43b1e962b6b9aeb65239f0b1e2244ca89b3b75/687474703a2f2f692e696d6775722e636f6d2f6c5547443375472e706e67)
-![](https://camo.githubusercontent.com/7051ef289121e6b6c843092802e5a5f1b6d4fcf5/687474703a2f2f692e696d6775722e636f6d2f586c756b3168762e706e67)
-![](https://camo.githubusercontent.com/3a73235dc66808a8dfadb5127adc5e2f145c1d6e/687474703a2f2f692e696d6775722e636f6d2f7853774e5049322e706e6)
-![](https://camo.githubusercontent.com/8a849e5a72b5e80ccc7531f8b1a034db0375ca36/687474703a2f2f692e696d6775722e636f6d2f574b4730716f302e706e67)
-![](https://camo.githubusercontent.com/8a849e5a72b5e80ccc7531f8b1a034db0375ca36/687474703a2f2f692e696d6775722e636f6d2f574b4730716f302e706e67)
-![](https://camo.githubusercontent.com/24b29d6b1f8f1cc559f6dc7f25ecc51efe61dc9e/687474703a2f2f692e696d6775722e636f6d2f6956484c6341552e706e67)
+![](https://i.imgur.com/wa0skbL.png)
+![](https://i.imgur.com/SEYA3GK.png)
+![](https://i.imgur.com/SVJ5pXy.png)
+![](https://i.imgur.com/DQWygX0.png)
+![](https://i.imgur.com/VI4CUEH.png)
+![](https://i.imgur.com/YKWPLwp.png)
