@@ -1,4 +1,4 @@
-![](https://i.imgur.com/VOdKHBR.png)
+![](https://i.imgur.com/Oo49GVv.png)
 
 This page gives information on how to configure the jClient. When you install the Client, you will get a file inside the versions folder named `Jabs-v1`. You should open this folder, create new file called `version.json` after start minecraft launcher on **1.8** minecraft version.
 
