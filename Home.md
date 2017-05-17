@@ -5,7 +5,7 @@ This wiki is designed to help you configure and troubleshoot issues with the jCl
 
 # Information
 [![](https://i.imgur.com/wa0skbL.png)](https://github.com/JabsClient/jClient-1.8/wiki/Configuration)
-![](https://i.imgur.com/SEYA3GK.png)
+[![](https://i.imgur.com/SEYA3GK.png)](https://github.com/JabsClient/jClient-1.8/wiki/Modification)
 ![](https://i.imgur.com/SVJ5pXy.png)
 ![](https://i.imgur.com/DQWygX0.png)
 ![](https://i.imgur.com/VI4CUEH.png)
