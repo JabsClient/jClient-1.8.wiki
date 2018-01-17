@@ -101,13 +101,4 @@ Descrição: Macro que sobe a tigela de sopa e desce a sopa sozinho sem precisar
 
 Macros feitos por : Jabs(JonathanBeia).
 
-Espero que curtam e tenham um boa utilização desses codes.
-
-Obs: Se algum macro tiver com defeito, ou coisa assim, favor me falar em pm ou em resposta desse post, para eu poder arrumar.
-
-Obs²: Este tópico inteiro foi tirado da minha página do GitHub e de um outro fórum(obscuro) que eu integro.
-
-Obs³: Esse tópico foi criado por min nos dois fórums e também na minha página do GitHub.
-
-
-Explicação sobre o tal bug do auto refil: para pessoas que usam esse auto refil que eu compartilhei com vocês, eu recomendo quando você estiver com 1 sopa desliga-lo, por 2 motivos, 1 que caso você estiver sem sopa, ele vai ficar louco e mostrando seu ponteiro na tela do mine pois ele procurar só a sopa para descer essa é a função dele , e como não existe sopa , ele vai estar procurando uma coisa "inexistente" no seu inventário e vai bugar, e 2 pois quando você morre com ele ligado ele tem um bug que não renasce, para coisas assim eu recomendo usar mod de auto respawn, para não bugar e você poder usar normalmente o macro. ;)
+Espero que curtam e tenham um boa utilização desses macros.
