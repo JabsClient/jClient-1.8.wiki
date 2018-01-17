@@ -13,5 +13,3 @@ This wiki is designed to help you configure and troubleshoot issues with the jCl
 
 ### Need help?
 The information on the wiki pages accessible through the sidebar on the right may contain answers to your questions. Please read them. If you still have an issue, join our Discord server.
-
-https://discord.gg/cA4Gnmd
